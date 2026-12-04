@@ -4,3 +4,8 @@ results/
 *.pt
 *.pth
 __pycache__/
+docs/presentations
+docs/papers
+
+# Final report will sit alone in docs/
+docs/reports
